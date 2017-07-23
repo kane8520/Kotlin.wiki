@@ -32,3 +32,15 @@ fun getSringLength(obj: Any): Int? {
    
    return null
 }
+
+val items = listOf("apple", "banana", "kiwi") // 리스트 생성
+
+when expression (java switch case)
+fun describe(obj: Anh): String =
+   when(obj) {
+     1 -> "One"
+     "Hello" -> "Greeting"
+     is Long -> "Long"
+     !is String -> "Not a string"
+     else -> "Unknown"
+}
