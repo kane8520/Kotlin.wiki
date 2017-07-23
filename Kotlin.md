@@ -44,3 +44,9 @@ fun describe(obj: Anh): String =
      !is String -> "Not a string"
      else -> "Unknown"
 }
+
+ranges
+val x = 3
+if(x in 1..10) {
+1~10 사이인지
+}
