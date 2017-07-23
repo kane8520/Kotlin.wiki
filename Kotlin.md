@@ -50,3 +50,18 @@ val x = 3
 if(x in 1..10) {
 1~10 사이인지
 }
+
+
+collections
+val items = listOf("apple", "banana", "kiwi")
+for(item in items) {
+}
+
+val items = setOf("apple", "banana", "kiwi")
+when {
+   "orange" in items -> println("juicy")
+   "apple" in items -> println("apple is fine too")
+}
+
+val fruits = listOf("banana", "avocado", "apple", "kiwi")
+fruits.filter{it.startWith("a")}.sortedBy{it}.map{it.toUpperCase()}.forEach{println(it)}
